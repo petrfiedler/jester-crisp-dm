@@ -1,0 +1,151 @@
+category,is_nsfw,topics,complexity,joke_id
+Other,False,"[""Alzheimer's disease"", 'Cancer', 'Doctor visit']",Low,1
+Dark Humor,True,"['Relationship', 'Infidelity', 'Pedophilia']",High,2
+Pun,False,"['Willie Nelson', 'concert', 'teeth']",Low,3
+One-liner,False,"['toilet', 'man', 'privy']",Low,4
+Pun,False,"['O. J. Simpson', 'Internet address', 'Slash command']",Low,5
+Satire,False,"['Bill Clinton', 'Hillary Clinton', 'Politics']",Medium,6
+Satire,False,"['feminism', 'sexism', 'light bulb']",Low,7
+Pun,False,"['dyslexia', 'devil worship', 'Santa']",Low,8
+One-liner,False,"['Jumper cables', ' Tie', ' Country']",Low,9
+Pun,False,"['Cannibalism', 'Clown', 'Joke']",Low,10
+Other,True,"['hurricane', 'tornado', 'divorce']",Low,11
+One-liner,False,"['golf', 'romance']",Low,12
+Pun,False,"['Japan', 'Elections', 'Humor']",Low,13
+Pun,True,"['daddy jokes', 'twist ending', 'pun']",Low,14
+Other,True,"['Blindness', 'Matzah', 'Joke']",Low,15
+One-liner,False,"['orange', 'parrot', 'carrot']",Low,16
+One-liner,False,"['men', 'light bulb', 'screw']",Low,17
+Pun,False,"['dog', 'telegram', 'pun']",Low,18
+Pun,False,"['language', 'American', 'identity']",Low,19
+Pun,False,"['Technology', 'Apple Products', 'Etch-A-Sketch']",Low,20
+Pun,False,"['tire', 'condom', 'Goodyear']",Low,21
+Pun,False,"['duck', 'pharmacy', 'condom']",Low,22
+Pun,False,"['Australian slang', 'boomerang']",Low,23
+Pun,False,"['parakeet', 'lawnmower', 'tweet']",Low,24
+Pun,True,"['condom', 'patio', 'kindergarten']",Low,25
+Pun,False,"['pants', 'dress code', 'pickup line']",Low,26
+Satire,False,"['Bill Clinton', 'Politics', 'Hogs']",High,27
+Story,False,"['Engineering', 'Microsoft']",Medium,28
+Pun,False,"['Scottish culture', 'humor', 'self-deprecation']",Medium,29
+Pun,False,"['Lawyer', 'Plumber', 'Unclog']",Low,30
+One-liner,False,"['Abortion', 'Bill', 'Politics']",Low,31
+Story,False,"['Religion', 'Methodist', 'Catholic']",Medium,32
+One-liner,False,"['American', 'World Cup', 'Beer']",Low,33
+One-liner,True,"['midwestern state', 'school', 'gun violence']",High,34
+Satire,True,"['Humor', 'Amazon', 'Natives']",High,35
+Pun,False,"['Polish', 'joke', 'bar']",Low,36
+Pun,False,"['Jewish', 'Eating Disorder', 'Dreams']",Low,37
+Pun,False,"['chicken', 'death', 'humor']",Medium,38
+One-liner,False,"['Relationship', 'Humor', 'Social Stereotypes']",Low,39
+Story,False,"['Irish', 'drinking culture']",Low,40
+One-liner,True,"['atheism', 'evolution', 'orgasm']",Low,41
+Satire,False,"['sex', 'humor', 'relationships']",Low,42
+One-liner,False,"['Music', 'Movies', 'Composers']",Low,43
+One-liner,False,"['horse', 'bar', 'puns']",Low,44
+Pun,False,"['Jewish', 'school play']",Low,45
+Dark Humor,True,"['prostitution', 'elderly', 'dark humor']",High,46
+Pun,False,"['Engineering', 'Retirement']",Low,47
+Other,False,"['Education', 'Degrees', 'Humor']",Low,48
+Story,False,"['engineering', 'human body', 'civil engineer']",Medium,49
+One-liner,True,"['Joke', 'Catholicism', 'Humor']",Low,50
+Pun,False,"['Clinton', 'eagle']",Low,51
+Pun,False,"['Bill Clinton', 'Monica Lewinsky', 'Bob Dole']",Low,52
+Story,False,"['family', 'marriage', 'sibling relationships']",High,53
+Story,False,"['Pope', 'Bible', 'Language']",Medium,54
+One-liner,False,"['twins', 'adoption', 'identity']",Low,55
+One-liner,False,"['Cindy Crawford', 'baseball cap', 'desert island']",Low,56
+One-liner,False,"['phone book', 'names', 'phones']",Low,57
+Pun,False,"['teddybears', 'lightbulbs']",Low,58
+Pun,False,"['Pun', 'Language Barrier', 'Cultural Humor']",Medium,59
+One-liner,False,"['Buddhism', 'hot dog', 'everything']",Low,60
+Satire,False,"['Hillary Clinton', 'fortune teller', 'politics']",High,61
+Pun,False,"['engineering', 'measurement', 'humor']",Low,62
+Story,False,"['engineer', 'physicist', 'mathematician']",Low,63
+Pun,False,"['Dyslexia', 'Pride', 'Movement']",Low,64
+Pun,True,"['Humor', 'Satire', 'Dark Humor', 'Racial Stereotypes']",High,65
+Pun,False,"['BMW', 'lawyer', 'materialism']",High,66
+One-liner,False,"['Brooms', 'Marriage', 'Whiskbroom']",Low,67
+Pun,False,"['Management', 'IT', 'Communication']",High,68
+Other,False,"['remarriage', 'grief', 'compromise']",Medium,69
+Pun,False,"['Job Interview', 'Responsibility']",Low,70
+One-liner,False,"['computers', 'tech', 'humor']",Low,71
+Story,False,"['College', 'Dorms', 'Rules']",Medium,72
+Story,False,"['Politics', 'History', 'Humor']",Medium,73
+One-liner,False,"['stalkers', 'bulbs', 'paranoia']",Low,74
+Satire,False,"['Sasquatch', 'Intelligence', 'Mystery']",Medium,75
+One-liner,False,"['car accident', 'wine', 'humor']",Low,76
+Satire,False,"['Congress', 'Progress']",Medium,77
+Pun,False,"['Government', 'Mafia', 'Organized']",Low,78
+One-liner,False,"['taxes', 'money', 'government']",Low,79
+Satire,False,"['Bill Clinton', 'Hillary Clinton', 'Pope']",Medium,80
+Pun,True,"['Racism', 'Currency exchange', 'Puns']",Medium,81
+Pun,False,"['Computer programmer', 'shampoo', 'repetition']",Low,82
+Satire,False,"['Relationship', 'Humor', 'Household']",Medium,83
+Satire,False,"['Engineering', 'War']",Low,84
+Satire,False,"['Politics', 'Light Bulb', 'Satire']",Medium,85
+One-liner,False,"['neutron', 'bar', 'nuclear']",Low,86
+Story,False,"['humor', ""doctor's office"", 'death']",Low,87
+Pun,False,"['Optometry', 'Czechoslovakia']",Low,88
+Pun,False,"['Radio conversation', 'Shipping', 'Canada']",Low,89
+Pun,False,"['programmers', 'lightbulb', 'hardware']",Low,90
+Pun,False,"['bear', 'dictionary', 'panda']",Low,91
+Story,False,"['School', 'Children', 'Principal']",Low,92
+Pun,False,"['job interview', 'salary', 'benefits package']",Low,93
+Pun,False,"['Atoms', 'Electrons']",Low,94
+Pun,False,"['Criticism', 'Perspective', 'Humor']",Medium,95
+Pun,False,"['lawyers', 'sandwiches', 'diner']",Low,96
+Story,False,"['Language', 'Negatives', 'Puns']",Medium,97
+Story,False,"['age', 'womanhood', 'exploration']",Medium,98
+Story,False,"['office', 'workplace', 'productivity']",Low,99
+Pun,False,"['Monarchy', 'Presidency']",Low,100
+Pun,False,"['Buddhism', 'Novocaine', 'Root Canal']",Low,101
+One-liner,False,"['jailbreak', 'preschool', 'child']",Low,102
+Pun,False,"['Doctor', 'Waiting Room', 'Invisibility']",Low,103
+Satire,True,"['Physics', 'Medical School', 'Education']",High,104
+Story,True,"['hunting', '911', 'humor']",Medium,105
+Story,False,"['Engineering', 'Pun', 'God']",Medium,106
+Pun,False,"['Heart Attack', 'English']",Low,107
+Satire,False,"['Relationships', 'Supermarket', 'Humor']",Low,108
+Satire,False,"['office politics', 'funeral', 'gossip']",Medium,109
+Pun,False,"['test', 'exam', 'money']",Low,110
+Satire,False,"['funeral', 'congratulations', 'humor']",Medium,111
+Story,False,"['parenting', 'water pistol', 'humiliation']",Low,112
+Pun,False,"['Paper Shredder', 'Employee', 'Office Work']",Low,113
+Story,False,"['Sherlock Holmes', 'astronomy', 'camping']",High,114
+Pun,False,"['AI', 'Car', 'Radio']",High,115
+Pun,False,"['Hot Air Balloon', 'Management', 'Blind Spot']",High,116
+Pun,False,"['corporate', 'CEO', 'coffee']",Low,117
+One-liner,True,"['Hiccups', 'Pharmacy', 'Wife']",High,118
+Pun,False,"['Three Little Pigs', 'Talking Pig']",Low,119
+One-liner,False,"['Puns', 'Computers', 'Error Messages']",Low,120
+Pun,False,"['Drunk', 'Catholic Church', 'Confessional']",Low,121
+Pun,False,"['Scotland', 'sheep', 'mathematics']",Low,122
+Pun,False,"['Chuck Norris', 'Time', 'Killing']",High,123
+One-liner,False,"['knock-knock joke', 'play on expectations']",Low,124
+One-liner,True,"['Spain', 'Food', 'Humor']",Low,125
+Pun,False,"['Nationalism', 'Paradise', 'Humor']",Low,126
+Satire,True,"['Politics', 'Capitalism', 'Government']",High,127
+Story,False,"['American', 'Canadian', 'Scot']",Medium,128
+Satire,False,"['Humor', 'Relationships', 'Dating']",Medium,129
+Pun,False,"['old man', 'doctor', 'medicine']",Low,130
+Satire,True,"['Mental health', 'Psychiatry', 'Self-esteem']",High,131
+Pun,True,"['Mickey Mouse', 'Minne Mouse', 'Goofy']",High,132
+One-liner,False,"['paper shredder', 'office humor', 'confusion']",Low,133
+Story,False,"['art', 'death', 'doctor']",Medium,134
+One-liner,False,"['mental hospital', 'poking', 'number sequence']",Low,135
+One-liner,False,"['job', 'door']",Low,136
+Other,False,"['turtles', 'birds', 'adoption']",Low,137
+Satire,False,"['President George W. Bush', 'fire', 'library']",Medium,138
+Satire,False,"['Politics', 'Punctuation Marks', 'Veterans Day']",Medium,139
+Pun,False,"['Chuck Norris', 'calendars', 'March']",Low,140
+One-liner,False,"[""McDonald's"", 'breakfast', '24']",Low,141
+Pun,False,"['God', 'Sin', 'Holy Water']",Low,142
+Pun,False,"['parachute', 'plane crash', 'backpack']",Low,143
+Story,False,"['farm', 'pig', 'hero']",Medium,144
+Pun,False,"['Firing Squad', 'Blonde', 'Lightning']",Low,145
+Satire,False,"['Work culture', 'Productivity', 'Communication']",Low,146
+Story,False,"['sale', 'shopping', 'aggression']",Medium,147
+Story,False,"['Heaven', 'lawyer', 'garbage collector']",Medium,148
+Story,False,"['Politics', 'Fairy Tales']",Medium,149
+Satire,False,"['Interview', 'Translation', 'Japan']",Low,150
